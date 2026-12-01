@@ -42,4 +42,4 @@
 | 2 | 2 | | | | | |
 | 2 | 3 | | | | | |
 
-**SÍNTESE DOS DADOS****
+**SÍNTESE DOS DADOS**
