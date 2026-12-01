@@ -32,9 +32,4 @@
 
 
 
-
-**SÍNTESE DOS DADOS**
-
-**EXECUÇÃO**
-
-**SÍNTESE DOS DADOS**
+**SÍNTESE DOS DADOS****
