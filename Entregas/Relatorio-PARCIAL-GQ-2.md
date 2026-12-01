@@ -27,9 +27,19 @@
 
 **3.2 TEMPO PRETENDIDO:** 00:20.00 (20 segundos)
 
+**Moderador:**
+**Observador:**
+
 
 **EXECUÇÃO**
 
-
+| Usuário | Tarefa | Atingiu o objetivo? | Seguiu o percurso previsto? | Compreendeu os comandos? | Apresentou dificuldades? | Tempo real |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| 1 | 1 | | | | | |
+| 1 | 2 | | | | | |
+| 1 | 3 | | | | | |
+| 2 | 1 | | | | | |
+| 2 | 2 | | | | | |
+| 2 | 3 | | | | | |
 
 **SÍNTESE DOS DADOS****
