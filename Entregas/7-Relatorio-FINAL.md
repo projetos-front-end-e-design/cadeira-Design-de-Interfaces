@@ -1,4 +1,4 @@
-# 📚 Relatório Final 2 — Entrega Parcial 2
+# 📚 Relatório Final — Entrega Parcial 2
 
 **👩‍🏫 Professora:** Christiane Quaresma  
 **👥 Alunos:** Amanda Aziz, Lucas Possídio e Lóren Gabriela  
