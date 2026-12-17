@@ -1,72 +1,77 @@
- <div align="center">
+<div align="center">
 
-# 📚 Zonall
-### Solução Digital para Acesso e Circulação de Livros
-
-**Projeto acadêmico — Design de Interfaces | UNICAP 2026.2**
-
+# Projeto de Design — Solução Digital  
 </div>
 
----
-
-### 💡 SOBRE O PROJETO
-
-O **Zonall** é uma proposta de solução digital desenvolvida com o objetivo de facilitar o acesso a livros e materiais de estudo, incentivando a reutilização e a circulação de obras entre leitores, estudantes e iniciativas locais.
-
-A proposta busca aproximar pessoas que possuem livros disponíveis daqueles que procuram alternativas mais acessíveis, além de ampliar a visibilidade de sebos, livrarias, bibliotecas, feiras e pontos comunitários de troca e doação.
-
-### 🎯 OBJETIVOS
-
-O projeto busca:
-
-- 📖 Facilitar o acesso a livros e materiais de estudo por meio de alternativas acessíveis.
-- ♻️ Incentivar a reutilização e a circulação de livros, valorizando o compartilhamento de obras.
-- 📍 Mapear e dar visibilidade a pontos locais de troca, doação e eventos literários.
-- 🏪 Aproximar leitores de sebos, livrarias independentes, bibliotecas e outras iniciativas locais.
-- 🤝 Promover a conexão entre estudantes, leitores e organizações envolvidas na circulação de livros.
+> 💡 **Trabalho desenvolvido para a disciplina de Design**, com foco no processo de ideação e na aplicação de princípios de Design para a construção de uma solução digital.
 
 ---
 
-### 🌱 OBJETIVO DE DESENVOLVIMENTO SUSTENTÁVEL (ODS)
+### 🎯 OBJETIVO
 
-A proposta está alinhada à **ODS 4 — Educação de Qualidade**, especialmente à **Meta 4.5**, que busca eliminar disparidades na educação e garantir igualdade de acesso à formação para pessoas em situação de vulnerabilidade.
+Desenvolver uma solução que contribua para:
 
-Nesse contexto, o Zonall pretende contribuir para a redução das barreiras de acesso a livros e materiais de apoio aos estudos, promovendo alternativas de circulação, reutilização, troca e doação de obras.
+- 📖 Facilitar o acesso a livros e materiais de estudo;
+
+- ♻️ Incentivar a reutilização e circulação de obras;
+
+- 🏪 Dar maior visibilidade a sebos, livrarias e iniciativas locais;
+
+- 🤝 Aproximar leitores, estudantes e pontos de troca, compra e doação;
+
+- 📍 Centralizar informações sobre locais que disponibilizam livros e materiais de forma acessível.
 
 ---
 
-### 🔎 PROBLEMÁTICA
+### 🌱 ODS RELACIONADA
 
-O projeto parte da identificação de uma desconexão entre três grupos:
+A proposta está relacionada à:
 
-- Pessoas que possuem livros em bom estado, mas não os utilizam mais;
-- Estudantes e leitores que procuram livros e materiais de estudo por preços mais acessíveis;
-- Sebos, livrarias, bibliotecas e iniciativas locais que necessitam de maior visibilidade e divulgação.
+### 📘 **ODS 4 — Educação de Qualidade**
 
-Diante desse cenário, o Zonall propõe utilizar a tecnologia como ferramenta de aproximação, divulgação e acesso a esses recursos.
+#### 🎯 Meta 4.5
+
+A proposta se relaciona à **Meta 4.5**, que busca garantir a igualdade de acesso à educação e à formação para pessoas em situação de vulnerabilidade.
+
+Nesse contexto, a solução busca facilitar o acesso a livros e materiais de estudo por meio da divulgação de pontos de troca, doação, compra e venda de livros, aproximando estudantes e leitores de alternativas mais acessíveis.
 
 ---
 
 ### 📂 SOBRE ESTE REPOSITÓRIO
 
-Este repositório reúne a documentação e os materiais desenvolvidos ao longo do projeto na disciplina de **Design de Interfaces**, contemplando diferentes etapas do processo de concepção da solução.
+Este repositório reúne os materiais desenvolvidos ao longo do processo de **Ideação**, incluindo a definição da ODS e sua meta específica, construção das personas, declaração dos desafios, geração de alternativas e seleção e refinamento das ideias.
 
-Entre os conteúdos presentes estão:
-
-- Definição da problemática e alinhamento com a ODS;
-- Pesquisa e fundamentação em dados;
-- Construção de personas e declaração dos desafios;
-- Geração, avaliação e refinamento de ideias;
-- Especificação das funcionalidades;
-- Desenvolvimento da identidade visual;
-- Mapas de navegação, fluxos de tarefas e telas;
-- Protótipos de interface;
-- Avaliação heurística e testes de usabilidade.
+```text
+cadeira-Design-de-Interfaces/
+│
+├── LICENSE
+├── README.md
+│
+└── Entregas/
+    ├── Relatorio-FINAL.md             relatório consolidado da etapa de ideação (Zonall)
+    ├── Relatorio-PARCIAL-GQ-2.md      protocolos de testes de usabilidade
+    │
+    ├── dados/                         pesquisa Retratos da Leitura no Brasil (2024)
+    │   ├── dados.md                   análise e contextualização dos dados
+    │   └── img/                       gráficos da pesquisa (img1..img10.png) e persona.png
+    │
+    ├── Desafios declarados/           definição do problema, ODS e ideação
+    │   ├── declaracao-desafio.md      desafio geral, 6 desafios específicos e selecionado
+    │   ├── geracao-ideias.md          ideias iniciais da equipe e propostas refinadas
+    │   ├── ods.md                     alinhamento com a ODS 4 (Meta 4.5) e problemática
+    │   └── personas.md                detalhamento da persona (Camila Oliveira)
+    │
+    ├── heuristicas/                   material sobre as Heurísticas de Nielsen
+    │   ├── h01.md .. h10.md           documentação das heurísticas (h01–h03 preenchidas)
+    │   └── img/                       imagens de apoio (carregando, controle, vida-real)
+    │
+    ├── Identidade Visual/
+    │   └── escolha.md                 definições de identidade visual
+    │
+    └── mapas/                         especificação e mapeamento do aplicativo
+        ├── funcionalidades.md         requisitos e módulos do aplicativo
+        ├── mapa-de-fluxo-tarefas.md   fluxos de tarefas do usuário
+        └── mapa-de-telas.md           estrutura e navegação entre telas
+```
 
 ---
-
-<div align="center">
-
-**Zonall — Conectando pessoas, livros e oportunidades.** 📚
-
-</div>
