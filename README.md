@@ -48,30 +48,32 @@ cadeira-Design-de-Interfaces/
 ├── README.md
 │
 └── Entregas/
-    ├── Relatorio-FINAL.md             relatório consolidado da etapa de ideação (Zonall)
-    ├── Relatorio-PARCIAL-GQ-2.md      protocolos de testes de usabilidade
+    ├── 1-Desafios declarados/                 definição do problema, ODS e ideação
+    │   ├── 1.1-ods.md                         alinhamento com a ODS 4 (Meta 4.5) e problemática
+    │   ├── 1.2-declaracao-desafio.md          desafio geral, 6 desafios específicos e selecionado
+    │   ├── 1.3-geracao-ideias.md              ideias iniciais da equipe e propostas refinadas
+    │   └── 1.4-personas.md                    detalhamento da persona (Camila Oliveira)
     │
-    ├── dados/                         pesquisa Retratos da Leitura no Brasil (2024)
-    │   ├── dados.md                   análise e contextualização dos dados
-    │   └── img/                       gráficos da pesquisa (img1..img10.png) e persona.png
+    ├── 2-Dados/                               pesquisa Retratos da Leitura no Brasil (2024)
+    │   ├── 2.1-dados.md                       análise e contextualização dos dados
+    │   └── img/                               gráficos da pesquisa (img1..img10.png) e persona.png
     │
-    ├── Desafios declarados/           definição do problema, ODS e ideação
-    │   ├── declaracao-desafio.md      desafio geral, 6 desafios específicos e selecionado
-    │   ├── geracao-ideias.md          ideias iniciais da equipe e propostas refinadas
-    │   ├── ods.md                     alinhamento com a ODS 4 (Meta 4.5) e problemática
-    │   └── personas.md                detalhamento da persona (Camila Oliveira)
+    ├── 3-Mapas e Funcionalidades/             especificação e mapeamento do aplicativo
+    │   ├── 3.1-funcionalidades.md             requisitos e módulos do aplicativo
+    │   ├── 3.2-mapa-de-telas.md               arquitetura e fluxograma de telas
+    │   └── 3.3-mapa-de-fluxo-tarefas.md       fluxos de tarefas do usuário
     │
-    ├── heuristicas/                   material sobre as Heurísticas de Nielsen
-    │   ├── h01.md .. h10.md           documentação das heurísticas (h01–h03 preenchidas)
-    │   └── img/                       imagens de apoio (carregando, controle, vida-real)
+    ├── 4-Identidade Visual/                   definições visuais do protótipo
+    │   ├── 4.1-Conceito-e-personalidade.md    conceito e personalidade da marca
+    │   ├── 4.2-Paleta-de-cores.md             paleta de cores do aplicativo
+    │   ├── 4.3-Tipografia.md                  escolhas tipográficas
+    │   ├── 4.4-Iconografia-e-estilo-grafico.md iconografia e estilo gráfico
+    │   └── 4.5-Aplicação-no-prototipo.md      aplicação visual no protótipo
     │
-    ├── Identidade Visual/
-    │   └── escolha.md                 definições de identidade visual
+    ├── 5-Testes de Usabilidade/               avaliação com usuários
+    │   └── 5.1-testes-usabilidade.md          protocolos de testes de usabilidade
     │
-    └── mapas/                         especificação e mapeamento do aplicativo
-        ├── funcionalidades.md         requisitos e módulos do aplicativo
-        ├── mapa-de-fluxo-tarefas.md   fluxos de tarefas do usuário
-        └── mapa-de-telas.md           estrutura e navegação entre telas
+    └── 6-Relatorio-FINAL.md                   relatório consolidado do projeto (Zonall)
 ```
 
 ---
