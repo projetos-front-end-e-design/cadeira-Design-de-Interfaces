@@ -3,7 +3,7 @@
 # Projeto de Design — Solução Digital  
 </div>
 
-> 💡 **Trabalho desenvolvido para a disciplina de Design**, com foco no processo de ideação e na aplicação de princípios de Design para a construção de uma solução digital.
+> **Trabalho desenvolvido para a disciplina de Design**, com foco no processo de ideação e na aplicação de princípios de Design para a construção de uma solução digital.
 
 ---
 
@@ -11,25 +11,25 @@
 
 Desenvolver uma solução que contribua para:
 
-- 📖 Facilitar o acesso a livros e materiais de estudo;
+- Facilitar o acesso a livros e materiais de estudo;
 
-- ♻️ Incentivar a reutilização e circulação de obras;
+- Incentivar a reutilização e circulação de obras;
 
-- 🏪 Dar maior visibilidade a sebos, livrarias e iniciativas locais;
+- Dar maior visibilidade a sebos, livrarias e iniciativas locais;
 
-- 🤝 Aproximar leitores, estudantes e pontos de troca, compra e doação;
+- Aproximar leitores, estudantes e pontos de troca, compra e doação;
 
-- 📍 Centralizar informações sobre locais que disponibilizam livros e materiais de forma acessível.
+- Centralizar informações sobre locais que disponibilizam livros e materiais de forma acessível.
 
 ---
 
-### 🌱 ODS RELACIONADA
+### 💠 ODS RELACIONADA
 
 A proposta está relacionada à:
 
-### 📘 **ODS 4 — Educação de Qualidade**
+### **ODS 4 — Educação de Qualidade**
 
-#### 🎯 Meta 4.5
+#### Meta 4.5
 
 A proposta se relaciona à **Meta 4.5**, que busca garantir a igualdade de acesso à educação e à formação para pessoas em situação de vulnerabilidade.
 
